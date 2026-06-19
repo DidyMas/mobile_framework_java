@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------
+Test set: com.mobile.tests.runners.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 11.94 s <<< FAILURE! -- in com.mobile.tests.runners.RunCucumberTest
+Login in mobile application.Successful login with valid credentials -- Time elapsed: 10.81 s <<< ERROR!
+java.lang.RuntimeException: No se pudo inicializar el driver
+	at com.mobile.framework.driver.DriverFactory.initializeDriver(DriverFactory.java:41)
+	at com.mobile.tests.hooks.Hooks.beforeScenario(Hooks.java:38)
+Caused by: org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: The application at 'C:\Users\Jorge Lyons\Downloads\app-V1.14.10-QA 1.apk' does not exist or is not accessible 
+Host info: host: 'PF4NN5E8', ip: '192.168.5.179'
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:app: C:\Users\Jorge Lyons\Downlo..., appium:appActivity: com.stratis.estaffing.Contr..., appium:appPackage: com.stratis.estaffing, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel 9 Pro XL, appium:newCommandTimeout: 120, appium:noReset: false, appium:platformVersion: 16.0, appium:udid: emulator-5554, platformName: ANDROID}]}]
+Capabilities {appium:app: C:\Users\Jorge Lyons\Downlo..., appium:appActivity: com.stratis.estaffing.Contr..., appium:appPackage: com.stratis.estaffing, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:deviceName: Pixel 9 Pro XL, appium:newCommandTimeout: 120, appium:noReset: false, appium:platformVersion: 16.0, appium:udid: emulator-5554, platformName: ANDROID}
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:114)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)
+	at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)
+	at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:170)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:235)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:604)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:211)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:197)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)
+	at com.mobile.framework.driver.DriverFactory.initializeDriver(DriverFactory.java:27)
+	... 1 more
+

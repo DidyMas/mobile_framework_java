@@ -1,0 +1,3 @@
+com\mobile\tests\runners\RunCucumberTest.class
+com\mobile\tests\hooks\Hooks.class
+com\mobile\tests\steps\LoginSteps.class
